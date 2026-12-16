@@ -1,0 +1,51 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Orbit Rescue · Tomorrow Gazette Arcade</title><style>*{box-sizing:border-box}body{margin:0;min-height:100dvh;color:#edf4ff;background:radial-gradient(ellipse at 50% 10%,var(--hue),transparent 68%),#04091a;font:16px/1.42 system-ui;--gold:#ffcd87;--teal:#7cf2df}button{font:inherit;color:inherit;cursor:pointer;border:1px solid #507091;background:#102339;border-radius:10px;padding:11px 14px;touch-action:manipulation}button:hover{border-color:var(--teal)}button:disabled{opacity:.65}button.gold{width:100%;font-weight:700;color:#27152e;background:linear-gradient(100deg,#ffdf92,#ffab72)}.row{display:flex;align-items:center;justify-content:space-between}small{font:600 13px monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}.meter{height:5px;background:#1d354e;margin-top:5px}.meter div{height:100%}main.arc{width:min(94%,510px);margin:2vh auto;padding:15px 17px 22px;background:#09182cee;border:1px solid #91acdf55;border-radius:18px;box-shadow:0 18px 90px #0006}.arc h1{font:normal clamp(26px,6vw,38px) Georgia;line-height:1.05;margin:0}.arc h3{margin:8px 0}.arc .row h1{flex:1 1 160px}.arc p{margin:12px 0}#hold{display:block;margin:auto}[hidden]{display:none!important}.tgbar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 4%;font:600 14px system-ui;border-bottom:1px solid #8885}.tgbar a{color:inherit;text-decoration:none;padding:10px 0}.tgbar a:last-child{border:1px solid #8888;padding:6px 15px;border-radius:24px}.tgbar a:hover{text-decoration:underline}.arc h2{font:normal 32px Georgia;margin:6px 0}
+.arc p{color:#c0d0e0;font-size:16px}
+.arc .row{gap:6px}
+.arc .row button{padding:8px 11px}
+.cab{display:block;width:100%;text-align:left;margin:12px 0;padding:17px;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 90% 60%,#24505f,transparent 55%),#091528}
+.cab svg{float:right;width:28%;max-width:92px}
+.cab b{display:block;font:26px Georgia;color:#fff;margin:6px 0}
+.arc a{color:var(--teal);display:inline-block;padding:10px 8px}
+.arc canvas,.power{width:min(100%,49dvh);display:block;aspect-ratio:1;margin:12px auto;touch-action:manipulation}
+.power{display:grid;gap:4px}
+.power button{padding:0;aspect-ratio:1;border-radius:8px;display:grid;place-items:center}
+.power svg{width:100%;height:100%}
+.power .lit{background:#0d3640;border-color:#387578}
+.power .lit svg{filter:drop-shadow(0 0 4px #58ffda88)}
+.arc .gold{margin:6px 0}
+.arc #readout{font:16px monospace;color:var(--gold);text-align:center}
+.treaty button{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.arc .ballot span{display:block;color:#92ebdf;font-size:14px}
+.pan{display:block;width:100%;overflow:hidden;background:#101930}
+.arc .pan{border-radius:12px;margin:10px 0}
+.arc .row{flex-wrap:wrap;font-size:14px}
+.arc .row button{padding:9px 7px}
+.arc .cab{min-height:119px}
+.arc .cab svg{margin-left:6px}
+.delegation{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:14px}
+.arc .echo{border-left:2px solid var(--gold);padding-left:12px;color:#ffd799}
+.phase{display:grid;width:min(100%,40dvh);aspect-ratio:1;grid-template-columns:repeat(5,1fr);gap:4px;margin:12px auto}
+.phase>div{display:grid;place-items:center;background:#191e3c;border-radius:12%;position:relative;border:1px solid #444678}
+.phase .wall{background:repeating-linear-gradient(135deg,#575095 0 4px,#302951 4px 9px)}
+.phase i,.phase b{position:absolute;aspect-ratio:1;border-radius:50%;width:75%;border:3px dashed}
+.phase b{width:46%;border:0;background:radial-gradient(circle at 35% 30%,white,currentColor 44%,#19214a);box-shadow:0 0 15px currentColor}
+.o0{color:#68fff0}.o1{color:#ffbd65}.dual.o0{left:3%}.dual.o1{right:3%}
+.steer:not([hidden]){display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.steer button{padding:10px 5px;min-height:44px}
+.steer button:first-child{grid-column:2;grid-row:1}
+.steer button:nth-child(5){grid-row:1;grid-column:1;color:var(--teal)}
+.steer button:last-child{grid-row:1;grid-column:3;color:var(--gold)}
+.echoes{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:16px 0}
+.echoes button{color:var(--glow);border-color:var(--glow);font-size:26px;aspect-ratio:1;padding:0}
+.echoes .flash{box-shadow:0 0 26px var(--glow);background:var(--glow);color:#07162a}
+.endart{text-align:center;font-size:44px;color:var(--teal);padding:30px 0;background:radial-gradient(ellipse,#2c4769,transparent 70%)}
+.endart.win{color:var(--gold);text-shadow:0 0 20px #ffa861}
+@media(prefers-reduced-motion:no-preference){
+ .hoverbot{animation:floatBot 2s infinite alternate ease-in-out}
+ .transit{animation:crossPort 12s linear infinite}
+ .endart.win{animation:shineIn .65s ease-out}
+}
+@keyframes floatBot{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+@keyframes crossPort{from{transform:translateX(-90px)}to{transform:translateX(610px)}}
+@keyframes shineIn{from{transform:scale(.35);opacity:0}to{transform:scale(1);opacity:1}}
+body{--hue:#174964}</style><div class="tgbar"><a href="https://honey-badger-labs.github.io/">Tomorrow Gazette</a><a href="https://tg-arcade.peppylace32.chatgpt.site">Arcade</a></div><main class=arc></main><script src="game.js"></script></html>
