@@ -2,7 +2,7 @@ const $=q=>document.querySelector(q),dlg=$('main'),colors=['#82dc94','#ff9d88','
 let sound=false,audio
 function tone(f,t=0){if(sound)phrase([f])}
 function sign(x){return x>0?'+'+x:String(x)}
-function arcade(){location.href='https://tg-arcade.peppylace32.chatgpt.site'}
+function arcade(){location.href='https://honey-badger-labs.github.io/tg-arcade/'}
 function cabinet(title,body){
  dlg.innerHTML='<div class=row><h1>'+title+'</h1>'+audioSwitch()+'</div>'+body
  window.scrollTo(0,0)
